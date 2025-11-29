@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@import "tw-animate-css";
+
+@import url('https://fonts.googleapis.com/css2?family=Kavoon&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kavoon&family=Lancelot&display=swap');
+
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+
+  --sidebar: hsl(273 80% 50%);
+
+  --sidebar-foreground: hsl(0, 0%, 100%);
+
+  --sidebar-primary: hsl(240 5.9% 10%);
+
+  --sidebar-primary-foreground: rgb(245, 245, 245);
+
+  --sidebar-accent: hsl(240, 17%, 88%);
+
+  --sidebar-accent-foreground: hsl(273 80% 50%);
+
+  --sidebar-border: hsl(220 13% 91%);
+
+  --sidebar-ring: hsl(217.2 91.2% 59.8%);
+}
+
+.dark {
+
+  --sidebar: hsl(240 5.9% 10%);
+
+  --sidebar-foreground: hsl(240 4.8% 95.9%);
+
+  --sidebar-primary: hsl(224.3 76.3% 48%);
+
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+
+  --sidebar-accent: hsl(240 3.7% 15.9%);
+
+  --sidebar-accent-foreground: hsl(240 4.8% 95.9%);
+
+  --sidebar-border: hsl(240 3.7% 15.9%);
+
+  --sidebar-ring: hsl(217.2 91.2% 59.8%);
+}
+
+@theme inline {
+
+  --color-sidebar: var(--sidebar);
+
+  --color-sidebar-foreground: var(--sidebar-foreground);
+
+  --color-sidebar-primary: var(--sidebar-primary);
+
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+
+  --color-sidebar-accent: var(--sidebar-accent);
+
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+
+  --color-sidebar-border: var(--sidebar-border);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+css:root {
+  /* Add custom sidebar variables */
+  --sidebar-background: 215 25% 27%; /* Dark blue-gray */
+  --sidebar-foreground: 210 40% 98%;
+  --sidebar-hover: 217 33% 17%;
+  --sidebar-active: 215 25% 17%;
+}
+
+.dark {
+  /* Dark mode sidebar colors if needed */
+  --sidebar-background: 222 47% 11%;
+  --sidebar-foreground: 210 40% 98%;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(to right, #e57a7a, #ef8247);
+}
+
+/* Add custom focus styles for inputs */
+input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+@layer components {
+  .textarea-visible {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  
+  .textarea-visible::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .textarea-visible:focus {
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+* {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
